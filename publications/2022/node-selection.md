@@ -16,9 +16,15 @@ authors = "Sander Borst, Daniel Dadush, Sophie Huiberts, Danish Kashaev."
 tags = ["paper", "branch-and-bound"]
 +++
 
-## PDF
-
-[arXiv]({{arxiv}})
+~~~
+<div class="paperdetails">
+<i style="font-weight: 300;">{{authors}}</i><br>
+{{ifdef venue}} {{ifdef link}} <a href="{{link}}">{{venue}}</a> &ensp;/&ensp; {{end}}{{end}}
+{{ifdef arxiv}} <a href="{{arxiv}}">arXiv</a> {{end}}
+{{ifdef code}} &ensp;/&ensp; <a href="{{code}}">code</a> {{end}}
+{{ifdef video}} &ensp;/&ensp; <a href="{{video}}">video</a> {{end}}
+{{ifdef talk}} &ensp;/&ensp; <a href="{{talk}}">talk</a> {{end}}
+~~~
 
 ## BibTeX
 ```plaintext

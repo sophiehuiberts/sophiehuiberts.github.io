@@ -55,15 +55,15 @@ hascode = false
         <a class="coauteur" href="https://homepages.cwi.nl/~dadush/">Daniel Dadush</a>,
         <a class="coauteur" href="https://www2.mathematik.tu-darmstadt.de/~disser/">Yann Disser</a>,
         <a class="coauteur" href="https://dblp.org/pid/193/9746.html">Uri Grupel</a>,
-        <a class="coauteur" href="https://dblp.uni-trier.de/pid/181/3566.html">Christopher Hojny</a>,
-        <a class="coauteur" href="https://dblp.uni-trier.de/pid/293/8658.html">Danish Kashaev</a>,
-        <a class="coauteur" href="https://sites.gatech.edu/seankafer/">Sean Kafer</a>,
+        <a class="coauteur" href="https://www.tue.nl/en/research/researchers/christopher-hojny">Christopher Hojny</a>,
+        <a class="coauteur" href="https://danishkash.github.io/">Danish Kashaev</a>,
+        <a class="coauteur" href="https://sites.google.com/view/seankafer/home">Sean Kafer</a>,
         <a class="coauteur" href="https://yintat.com/">Yin Tat Lee</a>,
         <a class="coauteur" href="https://glivshyts6.math.gatech.edu/">Galyna Livshyts</a>,
-        <a class="coauteur" href="https://www.mathematik.tu-darmstadt.de/optimierung/arbeitsgruppe_optimierung/personen_1/personendetails/mosis__nils.en.jsp">Nils Mosis</a>,
+        <a class="coauteur" href="https://www2.mathematik.tu-darmstadt.de/~mosis/">Nils Mosis</a>,
         <a class="coauteur" href="https://bentonatura.com/">Bento Natura</a>,
         <a class="coauteur" href="https://dblp.org/pid/220/4147.html">Samarth Tiwari</a>,
         <a class="coauteur" href="https://www.laszlovegh.eu/">László Végh</a>,
         <a class="coauteur" href="https://weltge.de/">Stefan Weltge</a>,
-        <a class="coauteur" href="https://dblp.org/pid/159/1513-2.html">Xinzhi Zhang</a>.
+        <a class="coauteur" href="https://www.microsoft.com/en-us/research/people/xinzhizhang/">Xinzhi Zhang</a>.
 ~~~

@@ -102,7 +102,7 @@ date = Date(2026,10,08)
 ~~~
 
 ## Teaching
-In fall 2026 I am teaching an M2 course at ENS Lyon jointly with Alantha Newman on Theory of (Linear) Optimization and Approximation Algorithms.
+In fall 2026 I taught an M2 course at ENS Lyon jointly with Alantha Newman on Theory of (Linear) Optimization and Approximation Algorithms.
 You can [find my lecture notes here](/files/lyon2026.pdf).
 
 ## Blog
@@ -110,14 +110,14 @@ You can [find my lecture notes here](/files/lyon2026.pdf).
 ~~~<br>~~~
 {{recentblogposts}}
 ~~~<br>~~~
-[All posts](/tag/blog) / [RSS feed](/feed.xml)
+[All posts](/tag/blog) / [RSS feed](/feed.xml) / [More TCS blogs](https://theory.report/)
 
 For more blogs in theoretical computer science, check out the aggregator at [theory.report](https://theory.report/).
 
 ## AI statement
-My mathematical work and my writing remain free from LLM involvement.
+My proof-based work and my writing remain free from LLM involvement.
 The thought of outsourcing either of those to robots fills me with little but sadness.
-For that reason I ask my collaborators to not use LLMs in our joint projects.
+For that reason I ask my collaborators to not use LLMs in our joint projects for those purposes.
 I expect that I can continue this way of working for as long as I want without 'falling behind'.
 I believe that this strategy of non-use is available not only to tenured researchers like myself but also to junior academics for generations to come.
 
