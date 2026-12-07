@@ -23,6 +23,52 @@
 
 <item>
   <title>
+    <![CDATA[  TCS as a science  ]]>
+  </title>
+  <link> https://sophie.huiberts.me/blog/2026/tcs-as-science/index.html </link>
+  <guid> https://sophie.huiberts.me/blog/2026/tcs-as-science/index.html </guid>
+  <description>
+    <![CDATA[  A blog series announcement.  ]]>
+  </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<blockquote>
+<p>This december I write a series on blog posts on theoretical computer science as a scientific pursuit. Planned table of contents:</p>
+<ol>
+<li><p>Introduction &#40;you are here&#41;</p>
+</li>
+<li><p>Interpretations of the Hirsch refutation &#40;coming soon&#41;</p>
+</li>
+<li><p>Galactic algorithms: symptom or cause &#40;coming soon&#41;</p>
+</li>
+<li><p>NP-hardness and the empirical content of theory &#40;coming soon&#41;</p>
+</li>
+<li><p>Conclusion &#40;coming soon&#41;</p>
+</li>
+</ol>
+</blockquote>
+<p>People, both junior and senior, are worried about the future. Given the events of the past months, there is much talk about the nature of our field. What is theoretical computer science? What do we value? What is our social mandate? Summits are organized, some open to the community and some deliberately elitist. The central question: what is there left for us to do if/when robots take away our role in proof production?</p>
+<p>Although I admire and appreciate the many shared declarations, I don&#39;t believe that shared statements of values are able to soothe people&#39;s vocational worries. Science is a pluralist enterprise: everyone has different views of what scientific progress looks like, different ideas on what makes an idea well-executed, and different ways of feeling productive. All those attitudes influence how you should answer the central question. Since those attitudes are individual, your answer must be individual. Statements of shared values can do a lot, but not tell you how to to feel as a human or as a scientist.</p>
+<p>Dear reader: I am not you, so I can not tell you how to feel. But I can attempt to lead by example. In this series I will write where I personally find value in our discipline. I will describe what I think about when I am not doing proofs and theorems. These are many parts of our work that can not be formalized, but which are important nevertheless. Some are universal to all TCS, but most are more local: applicable to only certain subfields, or fully localized within a single researcher or research group. The part that I describe is not more important than others; it is merely closest to my heart.</p>
+<p>I expect most people will disagree with &#40;at least part of&#41; what I write in this series. That is good. That is healthy scientific disagreement. I do not want you to agree with me: I want you to reflect alongside me. I want to demonstrate one type of scientific thinking that will not be taken by robots, and I hope that will help you identify that labor in yourself.</p>
+<blockquote>
+<p>I welcome participation on this conversation, especially public participation. Feel free to tag me on Bsky, or send me a guest blog post if you want to contribute in that way.</p>
+</blockquote>
+ ]]>
+  </content:encoded>
+    
+  <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Sophie Huiberts</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
     <![CDATA[  The poly Hirsch conjecture is solved&#33; And strongly poly LP&#33;  ]]>
   </title>
   <link> https://sophie.huiberts.me/blog/2026/hirsch/index.html </link>
