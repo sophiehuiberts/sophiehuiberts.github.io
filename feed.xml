@@ -23,6 +23,73 @@
 
 <item>
   <title>
+    <![CDATA[  Interpretations of the Hirsch conjecture  ]]>
+  </title>
+  <link> https://sophie.huiberts.me/blog/2026/interpretation/index.html </link>
+  <guid> https://sophie.huiberts.me/blog/2026/interpretation/index.html </guid>
+  <description>
+    <![CDATA[  Experts disagree.  ]]>
+  </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<blockquote>
+<p>This december I write a series on blog posts on theoretical computer science as a scientific pursuit. Planned table of contents:</p>
+<ol>
+<li><p><a href="https://sophie.huiberts.me/blog/2026/tcs-as-science">Introduction</a></p>
+</li>
+<li><p>Interpretations of the Hirsch refutation &#40;you are here&#41;</p>
+</li>
+<li><p>Galactic algorithms: symptom or cause &#40;coming soon&#41;</p>
+</li>
+<li><p>NP-hardness and the empirical content of theory &#40;coming soon&#41;</p>
+</li>
+<li><p>Conclusion &#40;coming soon&#41;</p>
+</li>
+</ol>
+</blockquote>
+<p>For this second installment of the series we talk about interpretations of theorems. Interpretation and opinion are everywhere, though you will mostly find them written within abstracts, introductions, research statements, and grant proposals. And you can often hear them in talks, which is why attending seminars and workshops is so important.</p>
+<p>Today&#39;s subject is interpretations of &#40;OpenAI&#39;s refutation of&#41; the polynomial Hirsch conjecture. Two weeks ago <a href="https://sophie.huiberts.me/blog/2026/hirsch">I wrote</a> about the result itself. They claim a construction of an infinite family of polyhedra with growing facet count \(n\) in sublinear dimension \(d = n^{o(1)}\) for which the combinatorial diameter is superpolynomial \(n^{\omega(1)}\).</p>
+<p>One effect is this: there is a family of polyhedra \(\{x : Ax \leq b\}\) with \(A \in \mathbb{R}^{n \times d}, b \in \mathbb{R}^n\) such that for every basic feasible solution \(x^B = A_B^{-1}b_B, B \subset [n],\) there is an objective vector \(c \in \mathbb{R}^d\) such that for every pivot rule, if one were to run a simplex method on the basic feasible solutions of \(\{x : Ax \leq b\}\) using that pivot rule, it would take at least \(n^{\omega(1)}\) pivot steps before reaching an optimal basic feasible solution maximizing the objective \(x \mapsto c^T x\).</p>
+<p>This part is technically-mathematically uncontroversial. Let us compare the above statement to an uncontroversial restatement of the result of Klee and Minty: there is a family of polyhedra \(\{x : Ax \leq b\}\) with \(A \in \mathbb{R}^{n \times d}, b \in \mathbb{R}^n, n=2d,\) such that <strong>there is a</strong> basic feasible solution \(x^B\)<strong>and</strong> an objective vector \(c \in \mathbb{R}^d\) such that for <strong>Dantzig&#39;s most-negative reduced cost</strong> pivot rule, if one were to run a simplex method on the basic feasible solutions of \(\{x : Ax \leq b\}\) using that pivot rule, it would take at least <strong>\(2^{n/2}\)</strong> pivot steps before reaching an optimal basic feasible solution maximizing the objective \(x \mapsto c^T x\).</p>
+<p>There are three differences between these two statements.</p>
+<ol>
+<li><p>the poly-Hirsch refutation quantifies over every BFS whereas KM quantify existentially.</p>
+</li>
+<li><p>the poly-Hirsch refutation holds for every pivot rule, KM only for the most-negative reduced cost rule &#40;and later literature has studied many other named pivot rules&#41;.</p>
+</li>
+<li><p>KM achieve an exponential lower bound, OAI only superpolynomial.</p>
+</li>
+</ol>
+<p>What we ask today is this: what do OAI&#39;s and KM&#39;s statements say about &quot;the worst-case complexity of the simplex method&quot;? This depends on who you ask. There are multiple camps of interpretation each with their own respectable opinions, depending largely on what counts as &#39;a simplex method&#39;.</p>
+<h2 id="different_sides_of_the_argument">Different sides of the argument</h2>
+<p>There are plenty of people who put in writing that the polytope diameter lower bounds the worst-case complexity of the simplex method. Some recent examples: <a href="https://arxiv.org/abs/2502.16398">Lasse Wulf says</a> that &quot;the runtime of the simplex algorithm is lower-bounded by diam&#40;P&#41;&quot;. <a href="https://arxiv.org/abs/2302.03977">Black, Borgwardt and Brugger say</a> that &quot;the existence of a strongly polynomial pivot rule for the Simplex method would require &#91;the polynomial Hirsch&#93; conjecture to be true&quot;. And <a href="https://arxiv.org/abs/1006.2814">Francisco Santos Leal says</a> &quot;apart of its central role in polytope theory, the significance of &#91;the polynomial Hirsch&#93; conjecture is that polynomial pivot rules cannot exist for the simplex method unless it holds. Even <a href="https://arxiv.org/abs/2307.05246">Kaibel and Kukharenko say</a> that &quot;the motivation for the interest in the diameter of polytopes is that it necessarily bounded by a polynomial in n &#40;i.e., the polynomial Hirsch-conjecture must be true&#41; if a polynomial time pivot rule for the simplex algorithm for linear programming exists.&quot;</p>
+<p>In another work Santos is more measured, <a href="https://arxiv.org/abs/1307.5900">there he says</a>: &quot;But we do not know whether polynomial pivot rules exist. Of course, this is impossible &#40;or, at least, it would require some delicate strategy to find a good initial vertex&#41; if the answer to the Hirsch question turns out to be that &#91;the maximum diameter for \(d\) dimensions and \(n\) facets&#93; is not bounded by a polynomial.&quot; This statement acknowledges the relevance of the poly Hirsch conjecture if we reason only about the second phase of a two-phase simplex method, and if we assume that the first phase does not use any knowledge about the objective vector.<sup id="fnref:phaseone">[1]</sup></p>
+<p><a href="https://arxiv.org/abs/1404.3320">Adler, Papadimitriou and Rubinstein go the other direction</a> by saying that &quot;even a super-polynomial lower bound would only falsify the conjectures for primal pivoting rules &#40;ones going through only feasible bases, i.e., vertices of the polytope&#41;, but not for the many other kinds of pivoting rules.&quot; Adler still advocates this point of view, <a href="https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/">telling Gil Kalai last month</a> that &quot;disproving the polynomial Hirsch conjecture does not rule out the existence of a strongly polynomial vertex-following algorithm for LP&quot; and pointing to <a href="https://www.researchgate.net/publication/228938187_The_arrangement_method_for_linear_programming_is_equivalent_to_the_phase-one_method">this IBM preprint</a> which argues that the diameter of the usual phase-on feasible set is linearly bounded.</p>
+<p>There are more results that could be seen to advocate against the diameter/simplex-running-time link. The <a href="https://arxiv.org/abs/2307.05246">previously mentioned paper of Kaibel and Kukharenko</a> constructs an extended formulation with one additional variable such that the resulting polyhedron has bounded diameter, thus arguing that &quot;if there is a pivot rule for the simplex algorithm for which one can bound the number of steps by a polynomial in the diameter plus the number of facets of the polyhedron of feasible solutions then the general linear programming problem can be solved in strongly polynomial time.&quot; They are very measured in their formulation: although that hypothetical strongly poly time LP algorithm is pivoting exactly like a simplex method, they do not call it a simplex method because it operates on a different polyhedron.</p>
+<h2 id="telling_a_story">Telling a story</h2>
+<p>Everyone agrees what the theorems say, but everyone has different interpretations. Oftentimes a person&#39;s opinion depends on their feelings about what the simplex method <em>really</em> is, theoretically speaking.</p>
+<p>In <a href="https://sophie.huiberts.me/blog/2026/hirsch/">my blog post on the OAI result</a> I wrote that it &quot;implies that all hopes are dead for a polynomial time simplex method IF we restrict ourselves to the traditional way of thinking where the algorithm only visits exact basic feasible solutions.&quot; This opinion exists in the context of <a href="https://arxiv.org/abs/2510.21613">our by-the-book paper</a>: there we argue the restriction to exact feasible bases is an artifact of theory that is not backed up by practical implementations of the simplex method. Instead we argue that measures such as bound perturbation are first-class features of &#39;the simplex method&#39; and the algorithm cannot be properly understood without accounting for their effect.</p>
+<p>All of this is productive scientific disagreement. We prove theorems because we want to understand certain phenomena, and even when we agree about a theorem we still have room to argue about the extent to which the theorem aids our understanding. A theorem and its proof can be formalized in Lean, but our understanding and interpretation can only exist inside of people.</p>
+<table class="fndef" id="fndef:phaseone">
+    <tr>
+        <td class="fndef-backref">[1]</td>
+        <td class="fndef-content">To the best of my knowledge this is true in practice: neither the starting basis nor the pivot directions during phase one make use of objective data. There are some exceptions: the objective is used during presolve, in <a href="https://github.com/ERGO-Code/HiGHS/blob/ae2dc9ee986af5687dc9c0bf2759f3d5e8b558da/highs/lp_data/HighsLpUtils.cpp#L947">equilibration scaling</a>, and when <a href="https://github.com/ERGO-Code/HiGHS/blob/ae2dc9ee986af5687dc9c0bf2759f3d5e8b558da/highs/simplex/HEkkPrimal.cpp#L2823">sampling the bound perturbations</a>. But under pre-2025 theorists&#39; understanding of the simplex method, none of those things existed. So I won&#39;t fault Paco for not knowing about them.</td>
+    </tr>
+</table> ]]>
+  </content:encoded>
+    
+  <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Sophie Huiberts</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
     <![CDATA[  TCS as a science  ]]>
   </title>
   <link> https://sophie.huiberts.me/blog/2026/tcs-as-science/index.html </link>
@@ -38,7 +105,7 @@
 <ol>
 <li><p>Introduction &#40;you are here&#41;</p>
 </li>
-<li><p>Interpretations of the Hirsch refutation &#40;coming soon&#41;</p>
+<li><p><a href="https://sophie.huiberts.me/blog/2026/interpretation">Interpretations of the Hirsch refutation</a></p>
 </li>
 <li><p>Galactic algorithms: symptom or cause &#40;coming soon&#41;</p>
 </li>

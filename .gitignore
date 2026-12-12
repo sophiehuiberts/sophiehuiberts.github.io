@@ -1,3 +1,5 @@
 _site/
 Gemfile.lock
 *.swp
+package.json
+package-lock.json
