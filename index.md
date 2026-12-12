@@ -115,9 +115,10 @@ You can [find my lecture notes here](/files/lyon2026.pdf).
 For more blogs in theoretical computer science, check out the aggregator at [theory.report](https://theory.report/).
 
 ## AI statement
-My proof-based work and my writing remain free from LLM involvement.
-The thought of outsourcing either of those to robots fills me with little but sadness.
-For that reason I ask my collaborators to not use LLMs in our joint projects for those purposes.
+I do my best to keep my proof-based work and my writing remain free from LLM involvement.
+The thought of outsourcing either of those to robots fills me with little but sadness,
+and I worry that the 'assistance' results in missing opportunities for thinking, learning and growing.
+
 I expect that I can continue this way of working for as long as I want without 'falling behind'.
 I believe that this strategy of non-use is available not only to tenured researchers like myself but also to junior academics for generations to come.
 
