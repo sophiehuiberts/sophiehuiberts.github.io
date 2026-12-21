@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" href="/libs/katex/katex.min.css">
+     
+  
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/css/franklin.css">
+  <!-- <link href="/css/style.css" rel="stylesheet" type="text/css"> -->
+  <link href="/css/col.css" rel="stylesheet" media="screen and (min-width: 630px)" type="text/css">
+   <title>The big-O model of time</title>  
+  <link rel="alternate" type="application/rss+xml" title="Sophie Huiberts Feed" href="/feed.xml" />
+
+  <meta property="og:type"  content="article">
+  <meta property="og:site_name" content="Sophie Huiberts">
+
+  
+  <meta property="og:title" content="The big-O model of time">
+  
+
+  
+  <meta property="og:description" content="Nothing valued is here. What is hidden here is dangerous and repulsive to us.">
+  
+
+
+</head>
+<body>
+
+
+
+<nav class="franklin-content" style="margin-top: 1.5em;">
+    <a href="/"><b>(home)</b></a>
+             &ensp; // &ensp;
+    <a href="/publications"><b>(publications)</b></a>
+             &ensp; // &ensp;
+    <a href="/tag/blog"><b>(blog)</b></a>
+             &ensp; // &ensp;
+    <a href="/scans"><b>(scans from the library)</b></a>
+</nav>
+<header class="franklin-content" style="margin-top: 1.5em;">
+   <h1>The big-O model of time</h1> 
+</header>
+<!-- Content appended here -->
+<div class="franklin-content">
+<blockquote>
+<p>This december I write a series on blog posts on theoretical computer science as a scientific pursuit. Planned table of contents:</p>
+<ol>
+<li><p><a href="/blog/2026/tcs-as-science">Introduction</a></p>
+</li>
+<li><p><a href="/blog/2026/interpretation">Interpretations of the Hirsch refutation</a></p>
+</li>
+<li><p>The big-O model of time &#40;you are here&#41;</p>
+</li>
+<li><p>NP-hardness and the empirical content of theory</p>
+</li>
+<li><p>Conclusion</p>
+</li>
+</ol>
+</blockquote>
+<p>In theoretical computer science we often describe the running time of algorithms using <em>big-O notation</em>. This notation encourages us to forget about constant factors in the running time, leading to statements such as &quot;heapsort, merge sort, and timsort each run in <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n \log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> time.&quot; The expression <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n \log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> could mean <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">2n\log n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span></span></span></span> but could also mean <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>1000</mn></msup><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">2^{1000} n \log n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0085em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1000</span></span></span></span></span></span></span></span></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span></span></span></span>. The hidden constants can be very high.</p>
+<p>If you are a theoretician then you probably believe that forgetting about constant factors is nice. It is one less piece of data to keep track of when writing, and one less criteria to optimize your analysis for. My own papers make heavy use of big-O notation when expressing running times for exactly those reasons.</p>
+<p>Another benefit of big-O notation is that there is a type of honesty contained in it. Theoreticians work with hugely simplified models of computers. In these models there are no caches, no branch predictors, no IEEE 754. None of the features that make real hardware so interesting. When proving theorems it is very nice not to have to think about cache behavior, because we do not know <em>how</em> to think about cache behavior. I think that we couldn&#39;t be precise even if we wanted to: the necessary theory doesn&#39;t exist yet. Even the most accurate theorems could only be exact up to a factor 100 at best. When we write <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n \log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span>, this is partly an admission of that fact: we did not attempt to construct our running time in any useful sense.</p>
+<p>Nevertheless, big-O is bad for us. Big-O notation leads theorists to make incorrect predictions about which algorithms are best. It leads us to behave in strange ways, where we celebrate bullshit results as if they are a big deal. One prominent example is dense matrix multiplication. Strassen&#39;s algorithm runs in time <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2.807</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^{2.807})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2.807</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>. There are <a href="https://www.smbc-comics.com/comic/mathematicians">celebrated algorithms</a> for matrix multiplication which are faster than Strassen&#39;s: they run in time <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2.496</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^{2.496})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2.496</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> or <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2.3728639</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^{2.3728639})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2.3728639</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> or even <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2.3728596</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^{2.3728596})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2.3728596</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>.<sup id="fnref:oai"><a href="#fndef:oai" class="fnref">[1]</a></sup> Despite being faster, all these algorithms are actually slower in practice.</p>
+<p>To me this is a clear scientific failure. Our theory predicts the newer algorithms are faster, but in practice the older algorithms are faster. As straightforwardly wrong as any theory could ever be.</p>
+<p>This failure is caused by an invalid assumption in our models. In the big-O model of time, every interesting input has size <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><msup><mn>2</mn><msup><mn>2</mn><msup><mn>2</mn><mn>1000</mn></msup></msup></msup></mrow><annotation encoding="application/x-tex">n &gt; 2^{2^{2^{1000}}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1889em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.1889em;"><span style="top:-3.1889em;margin-right:0.05em;"><span class="pstrut" style="height:2.8259em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mtight">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.1799em;"><span style="top:-3.1799em;margin-right:0.0714em;"><span class="pstrut" style="height:2.7489em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mtight">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.0484em;"><span style="top:-3.0484em;margin-right:0.1em;"><span class="pstrut" style="height:2.6444em;"></span><span class="mord mtight"><span class="mord mtight">1000</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>.<sup id="fnref:large"><a href="#fndef:large" class="fnref">[2]</a></sup> Smaller inputs are assumed to be irrelevant. That fact keeps leading us to spend time on useless work and yet we keep using the big-O model.</p>
+<p>Here I mean useless in the sense of not being useful for practical application. There is no value in actually implementing these &quot;fast&quot; algorithms in any circumstance. Many folks, like <a href="https://rjlipton.com/2010/10/23/galactic-algorithms/">Regan and Lipton</a>, argue that there are still valuable understanding gained from the research lines that consistently produce &#39;galactic algorithms&#39;. <a href="https://en.wikipedia.org/wiki/Against_Method">Feierabend&#39;s wisdom</a> notwithstanding, I believe that such proclamations of value require in-depth substantiation. Existing arguments are, in my opinion, not persuasive enough to justify the community&#39;s current level of effort expenditure on slow-but-asymptotically-fast algorithms.<sup id="fnref:junior"><a href="#fndef:junior" class="fnref">[3]</a></sup></p>
+<p>The only problem: do we have a model to replace big-O with? What should a model of time satisfy? Should all areas of theory standardize on a single model of time, or are different models suitable for different situations? Even though these are not open questions in the mathematical sense, they are important research questions.</p>
+<p><table class="fndef" id="fndef:oai">
+    <tr>
+        <td class="fndef-backref"><a href="#fnref:oai">[1]</a></td>
+        <td class="fndef-content">The corporations have touched this topic with great enthusiasm. The latest news is that the optimal exponent is <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mrow><mn>9</mn><mi mathvariant="normal">/</mi><mn>4</mn></mrow></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^{9/4})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.138em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.888em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">9/4</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>, but the algorithm is so non-constructive that the LLMs refuse to tell any bounds on the leading constant.</td>
+    </tr>
+</table>
+ <table class="fndef" id="fndef:large">
+    <tr>
+        <td class="fndef-backref"><a href="#fnref:large">[2]</a></td>
+        <td class="fndef-content">You can pick your favorite large number here. The big-O model cares only about asymptotics, and so any finite bound <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">n &gt; C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span> is implied by the asymptotic assumption.</td>
+    </tr>
+</table>
+ <table class="fndef" id="fndef:junior">
+    <tr>
+        <td class="fndef-backref"><a href="#fnref:junior">[3]</a></td>
+        <td class="fndef-content">Recall that this is a personal blog, and these are just my opinions. But if you are a junior researcher, and if this criticism applies to your work, then I do encourage you to think about what arguments in favor of big-O you find personally persuasive. Explain why it makes sense for you to do what you do. Being able to articulate these implicit values and assumptions will help you when it is time to apply for jobs and/or grants.</td>
+    </tr>
+</table>
+</p>
+<footer>
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Sophie Huiberts.
+     <time datetime="2026-12-19">2026-12-19</time>.
+    <br>
+    Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a>
+</footer>
+</div><!-- CONTENT ENDS HERE -->
+    
+        
+
+
+
+    
+    
+  </body>
+</html>
