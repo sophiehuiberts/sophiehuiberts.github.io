@@ -15,9 +15,9 @@ rss_pubdate = date
 > Planned table of contents:
 > 0. Introduction (you are here)
 > 1. [Interpretations of the Hirsch refutation](/blog/2026/interpretation)
-> 2. Galactic algorithms: symptom or cause (coming soon)
-> 3. NP-hardness and the empirical content of theory (coming soon)
-> 4. Conclusion (coming soon)
+> 2. [The big-O model of time](/blog/2026/bigo)
+> 3. NP-hardness and the empirical content of theory
+> 4. Conclusion
 
 People, both junior and senior, are worried about the future.
 Given the events of the past months, there is much talk about the nature of our field.
