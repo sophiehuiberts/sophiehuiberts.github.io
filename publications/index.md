@@ -36,7 +36,7 @@ hascode = false
             <h2 class="page__title">Miscellaneous</h2>
             <ol>
                 <li class="paper"><a class="papertitel" href="https://www.vvsor.nl/stator/pages/stator-july-2025/">Het Dieetprobleem</a><br/>
-                    STAtOR, July 2025. <a class="talklink" href="https://www.youtube.com/watch?v=OrhiqVmsVxE">video</a>
+                    STAtOR, July 2025. Also appeared in <a href="https://www.nvvw.nl/2026/12/inhoud-euclides-102-3/">Euclides>, December 2026. <a class="talklink" href="https://www.youtube.com/watch?v=OrhiqVmsVxE">video</a>
                 </li>
                 <li class="paper"><a class="papertitel" href="http://bulletin.eatcs.org/index.php/beatcs/issue/view/40">Prizes and Prejudice</a><br/>
                     Bulletin of the EATCS, 2022.

@@ -47,7 +47,7 @@ date = Date(2026,10,08)
                     </p>
 
                     <h3>Sophie online</h3>
-        <div style="text-align: center;"><a href="mailto:sophie@huiberts.me">email</a>&ensp;//&ensp;<a href="https://dblp.uni-trier.de/pid/210/1008.html">dblp</a>&ensp;//&ensp;<a href="https://scholar.google.com/citations?user=s2ii11EAAAAJ">scholar</a>&ensp;//&ensp;<a href='https://www.youtube.com/@sophiehuiberts'>youtube</a>&ensp;//&ensp;<a href='https://bsky.app/profile/sophie.huiberts.me' rel="me">bluesky</a>&ensp;//&ensp;<a href='https://mathstodon.xyz/@SophieHuiberts' rel="me">mastodon</a></div>
+        <div style="text-align: center;"><a href="mailto:sophie@huiberts.me">email</a>&ensp;//&ensp;<a href="https://dblp.uni-trier.de/pid/210/1008.html">dblp</a>&ensp;//&ensp;<a href='https://mu.social/profile/sophie.huiberts.me' rel="me">atmosphere (mu)</a>&ensp;//&ensp;<a href='https://www.youtube.com/@sophiehuiberts'>youtube</a>&ensp;//&ensp;<a href='https://bsky.app/profile/sophie.huiberts.me' rel="me">atmosphere (bsky)</a>&ensp;//&ensp;<a href='https://mathstodon.xyz/@SophieHuiberts' rel="me">fediverse</a></div>
                     <p>
                         Since 2023 I have stopped flying.
                         I made this decision due to the outsized climate impact of air travel,
@@ -115,8 +115,12 @@ You can [find my lecture notes here](/files/lyon2026.pdf).
 For more blogs in theoretical computer science, check out the aggregator at [theory.report](https://theory.report/).
 
 ## AI statement
-I do my best to keep my proof-based work and my writing remain free from LLM involvement.
-The thought of outsourcing either of those to robots fills me with little but sadness,
+My writing will remain free from LLM involvement.
+The practice of deliberate writing and research is too important to give up under any circumstance.
+I do use LLMs to parse through LLM-generated pdf files; I try not to bother reading a text nobody bothered to write.
+
+For original proof-based work, I try to stay away from LLMs too.
+The thought of outsourcing this to robots fills me with little but sadness,
 and I worry that the 'assistance' results in missing opportunities for thinking, learning and growing.
 
 I expect that I can continue this way of working for as long as I want without 'falling behind'.
@@ -125,5 +129,5 @@ I believe that this strategy of non-use is available not only to tenured researc
 At the same time, I can see a future where mathematicians use open-source robots to take up research projects of previously-unimaginable scale and scope.
 That future will be good in its own way.
 
-Whichever way the field goes regarding LLM usage, there will remain fruitful mathematical work to be done.
+There will remain fruitful mathematical work to be done.
 The demand for mathematical thinking, and for humans who can do that thinking, is going nowhere.
