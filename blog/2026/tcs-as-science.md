@@ -16,8 +16,9 @@ rss_pubdate = date
 > 0. Introduction (you are here)
 > 1. [Interpretations of the Hirsch refutation](/blog/2026/interpretation)
 > 2. [The big-O model of time](/blog/2026/bigo)
-> 3. NP-hardness and the empirical content of theory
-> 4. Conclusion
+> 3. [The Exponential Time Hypothesis](/blog/2026/eth)
+> 4. NP-hardness and the empirical content of theory
+> 5. Conclusion
 
 People, both junior and senior, are worried about the future.
 Given the events of the past months, there is much talk about the nature of our field.

@@ -47,7 +47,14 @@ date = Date(2026,10,08)
                     </p>
 
                     <h3>Sophie online</h3>
-        <div style="text-align: center;"><a href="mailto:sophie@huiberts.me">email</a>&ensp;//&ensp;<a href="https://dblp.uni-trier.de/pid/210/1008.html">dblp</a>&ensp;//&ensp;<a href='https://mu.social/profile/sophie.huiberts.me' rel="me">atmosphere (mu)</a>&ensp;//&ensp;<a href='https://www.youtube.com/@sophiehuiberts'>youtube</a>&ensp;//&ensp;<a href='https://bsky.app/profile/sophie.huiberts.me' rel="me">atmosphere (bsky)</a>&ensp;//&ensp;<a href='https://mathstodon.xyz/@SophieHuiberts' rel="me">fediverse</a></div>
+        <div style="text-align: center;">
+        <a href="mailto:sophie@huiberts.me">email</a>&ensp;//&ensp;
+        <a href="https://dblp.uni-trier.de/pid/210/1008.html">dblp</a>&ensp;//&ensp;
+        <a href='https://www.youtube.com/@sophiehuiberts'>youtube</a>&ensp;//&ensp;
+        <a href='https://mu.social/profile/sophie.huiberts.me' rel="me">mu.social</a>&ensp;//&ensp;
+        <a href='https://bsky.app/profile/sophie.huiberts.me' rel="me">bsky</a>&ensp;//&ensp;
+        <a href='https://mathstodon.xyz/@SophieHuiberts' rel="me">fediverse</a>
+        </div>
                     <p>
                         Since 2023 I have stopped flying.
                         I made this decision due to the outsized climate impact of air travel,
@@ -58,7 +65,7 @@ date = Date(2026,10,08)
                     <p>
                         In order to stay connected with my long-distance scientific community,
                         I am active on the microblogging platforms.
-                        If you are considering joining one, I would suggest Bluesky.
+                        If you are considering joining one, I would suggest the ATmosphere (for example through Bluesky).
                         There is an active community of theoretical computer scientists there.
                     </p>
 
