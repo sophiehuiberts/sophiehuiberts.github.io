@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" href="/libs/katex/katex.min.css">
+     
+  
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/css/franklin.css">
+  <!-- <link href="/css/style.css" rel="stylesheet" type="text/css"> -->
+  <link href="/css/col.css" rel="stylesheet" media="screen and (min-width: 630px)" type="text/css">
+   <title>The Exponential Time Hypothesis</title>  
+  <link rel="alternate" type="application/rss+xml" title="Sophie Huiberts Feed" href="/feed.xml" />
+
+  <meta property="og:type"  content="article">
+  <meta property="og:site_name" content="Sophie Huiberts">
+
+  
+  <meta property="og:title" content="The Exponential Time Hypothesis">
+  
+
+  
+  <meta property="og:description" content="Nothing valued is here. What is hidden here is dangerous and repulsive to us.">
+  
+
+
+</head>
+<body>
+
+
+
+<nav class="franklin-content" style="margin-top: 1.5em;">
+    <a href="/"><b>(home)</b></a>
+             &ensp; // &ensp;
+    <a href="/publications"><b>(publications)</b></a>
+             &ensp; // &ensp;
+    <a href="/tag/blog"><b>(blog)</b></a>
+             &ensp; // &ensp;
+    <a href="/scans"><b>(scans from the library)</b></a>
+</nav>
+<header class="franklin-content" style="margin-top: 1.5em;">
+   <h1>The Exponential Time Hypothesis</h1> 
+</header>
+<!-- Content appended here -->
+<div class="franklin-content">
+<blockquote>
+<p>This december I write a series on blog posts on theoretical computer science as a scientific pursuit. Planned table of contents:</p>
+<ol>
+<li><p><a href="/blog/2026/tcs-as-science">Introduction</a></p>
+</li>
+<li><p><a href="/blog/2026/interpretation">Interpretations of the Hirsch refutation</a></p>
+</li>
+<li><p><a href="/blog/2026/bigo">The big-O model of time</a></p>
+</li>
+<li><p>The Exponential Time Hypothesis &#40;you are here&#41;</p>
+</li>
+<li><p>NP-hardness and the empirical content of theory</p>
+</li>
+<li><p>Conclusion</p>
+</li>
+</ol>
+</blockquote>
+<p>This is a series about theoretical computer scientists&#39; judgements and perspectives. And there has never been a better time to see those in action than the past months. The refutations of the Exponential Time Hypothesis have provided some especially clear examples.</p>
+<p>Erica Klarreich wrote <a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/">a good article about the impact of ETH&#39;s refutation</a> and this blog post will dissect some of the statements therein. I do not mean to single out Klarreich or the people she interviewed, it is just convenient that her article provides a nice written record to cite. For most of the sentences I quote, I have previously heard nearly identical sentiments from other colleagues during conversations or talks.</p>
+<h2 id="quote_1"><a href="#quote_1" class="header-anchor">Quote 1</a></h2>
+<blockquote>
+<p>An AI model showed that 3SAT &#91;..&#93; is easier than anticipated.</p>
+</blockquote>
+<p>In almost every normal conversation outside the halls of pure mathematicians, this statement is false. The disproof of ETH has no bearing on the easiness or hardness of SAT. Klarreich writes as much, stating that &quot;researchers have come up with powerful programs that efficiently solve most SAT puzzles that arise in the real world&quot;. SAT is solveable on the computer and it is solveable efficiently. This was true in September 2026, and nothing about that changed in October 2026.</p>
+<p>How bad are the new SAT algorithms? Ruhollah Majdoddin <a href="https://arxiv.org/abs/2610.41622">takes full responsibility</a> for the estimate that Anthropic&#39;s running time bound does not beat the previous best known up to at least <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mrow><mn>2.2</mn><mo>⋅</mo><mn>1</mn><msup><mn>0</mn><mn>12</mn></msup></mrow></msup></mrow><annotation encoding="application/x-tex">2^{2.2 \cdot 10^{12}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9869em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9869em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2.2</span><span class="mbin mtight">⋅</span><span class="mord mtight">1</span><span class="mord mtight"><span class="mord mtight">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-2.931em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">12</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span> variables. For reference, <a href="https://en.wikipedia.org/wiki/Eddington_number">Wikipedia says</a> that the observable universe is estimated to contain as few as <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><msup><mn>0</mn><mn>80</mn></msup></mrow><annotation encoding="application/x-tex">10^{80}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">80</span></span></span></span></span></span></span></span></span></span></span></span> protons.</p>
+<p>Klarreich brings us far enough into the mathematical word as to use &quot;easy&quot; in the TCS jargon way, making it so that &quot;easy&quot; now means &quot;deterministic <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mi mathvariant="normal">/</mi><msqrt><mrow><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow></msqrt><mo stretchy="false">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">2^{O(n \log \log n / \sqrt{\log n})}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9514em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9514em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">O</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">n</span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mop mtight"><span class="mtight">l</span><span class="mtight">o</span><span class="mtight" style="margin-right:0.01389em;">g</span></span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mop mtight"><span class="mtight">l</span><span class="mtight">o</span><span class="mtight" style="margin-right:0.01389em;">g</span></span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mord mathnormal mtight">n</span><span class="mord mtight">/</span><span class="mord sqrt mtight"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8406em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mtight" style="padding-left:0.833em;"><span class="mop mtight"><span class="mtight">l</span><span class="mtight">o</span><span class="mtight" style="margin-right:0.01389em;">g</span></span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mord mathnormal mtight">n</span></span></span><span style="top:-2.8006em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail mtight" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width='400em' height='1.08em' viewBox='0 0 400000 1080' preserveAspectRatio='xMinYMin slice'><path d='M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1994em;"><span></span></span></span></span></span><span class="mclose mtight">)</span></span></span></span></span></span></span></span></span></span></span></span> instead of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1.32</mn><msup><mn>8</mn><mi>n</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1.328^n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord">1.32</span><span class="mord"><span class="mord">8</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> above <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><msup><mn>2</mn><mrow><mn>1</mn><msup><mn>0</mn><mn>12</mn></msup></mrow></msup></mrow><annotation encoding="application/x-tex">n &gt; 2^{10^{12}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.9869em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9869em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span><span class="mord mtight"><span class="mord mtight">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-2.931em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">12</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>&quot;. This definition of &quot;easy&quot; is completely unrelated to the everyday concept of &quot;solveable in practice&quot;. That is an impressive bit of science communication, teaching the public about developments in fine-grained complexity theory, but to me it also painfully showcases our alienation from real-world conceptions of easy and hard.</p>
+<h2 id="quote_2"><a href="#quote_2" class="header-anchor">Quote 2</a></h2>
+<blockquote>
+<p>The exponential time hypothesis &#91;..&#93; said roughly that there is no way to solve 3SAT that’s significantly faster than just trying every possible solution.</p>
+</blockquote>
+<p>This are Klarreich&#39;s words, but you can hear similar statements in people&#39;s talks even today. It is a claim that has always bugged me. Even in the big-O model of time, <a href="https://arxiv.org/abs/1804.07901">a bound like <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1.32</mn><msup><mn>8</mn><mi>n</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1.328^n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord">1.32</span><span class="mord"><span class="mord">8</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></a> would be a &#39;substantial improvement&#39; over the <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mn>2</mn><mi>n</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(2^n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> time that trying every solution would take. But somehow, it is not uncommon for <em>fine-grained</em> complexity theorists to take those two exponentials as morally equivalent.</p>
+<h2 id="quote_3"><a href="#quote_3" class="header-anchor">Quote 3</a></h2>
+<blockquote>
+<p>Probably, Lokshtanov said, some of the new techniques will eventually also find their way into practical SAT solvers.</p>
+</blockquote>
+<p>This is a statement about the real world, and one which I am not sure Lokshtanov has the expertise necessary to make. I <a href="https://mu.social/profile/sophie.huiberts.me/post/3n5dda5q5b22c">asked on the Atmosphere</a> and I didn&#39;t find anyone who agreed with him. I had a fancy LLM read the ETH refutation pdfs and it did not describe anything as worth implementing either. Then I made it implement something anyway and indeed that didn&#39;t help.</p>
+<p>This is not a failure uniquely attributable to Lokshtanov. Yes, he is commenting on a subject &#40;solver development&#41; outside his expertise &#40;complexity theory&#41;. But it is also a failure of Quanta that they were willing to print a statement like this without running it by an actual expert on the matter.</p>
+<p>The problem is even broader: such unearned claims of real-world applicability are pervasive in TCS &#40;and math more broadly&#41;. We are too loosey-goosey about our modeling assumptions and our relation to practice. It is super common for grant applications and paper introductions to suggest usefulness of our research without there being the appropriate ground-work done by the authors to support their claims. This is not malice, it is a community-wide blind spot &#40;that I have certainly been guilty in the past, and likely will be guilty of in the future&#41;.</p>
+<h2 id="conclusion"><a href="#conclusion" class="header-anchor">Conclusion</a></h2>
+<p>As with every post in this series, I am not here to yuck anyone&#39;s yum. Anything goes, let a hundred flowers blooms, scientific pluralism and all that. But I do want you to read this and observe that there discursive moves happening here. Words are redefined in ways highly specific to the sub-discipline, and which would be dubious to anyone outside. It is a fun exercise to reflect on how we individually want to relate to that.</p>
+<footer>
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Sophie Huiberts.
+     <time datetime="2026-12-26">2026-12-26</time>.
+    <br>
+    Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a>
+</footer>
+</div><!-- CONTENT ENDS HERE -->
+    
+        
+
+
+
+    
+    
+  </body>
+</html>
