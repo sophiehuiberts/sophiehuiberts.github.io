@@ -7,7 +7,7 @@ date = Date(2026, 12, 30)
 tags = ["blog","theory"]
 
 rss_title = title
-rss_description = "Explicit and implicit"
+rss_description = "What does progress look like?"
 rss_pubdate = date
 +++
 
