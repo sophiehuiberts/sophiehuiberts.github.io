@@ -17,7 +17,7 @@ rss_pubdate = date
 > 1. [Interpretations of the Hirsch refutation](/blog/2026/interpretation)
 > 2. The big-O model of time (you are here)
 > 3. [The Exponential Time Hypothesis](/blog/2026/eth)
-> 4. NP-hardness and the empirical content of theory
+> 4. [The empirical content of theory](/blog/2026/nphard)
 > 5. Conclusion
 
 In theoretical computer science we often describe the running time of algorithms using *big-O notation*.

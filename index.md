@@ -123,15 +123,15 @@ For more blogs in theoretical computer science, check out the aggregator at [the
 
 ## AI statement
 My writing will remain free from LLM involvement.
-The practice of deliberate writing and research is too important to give up under any circumstance.
-I do use LLMs to parse through LLM-generated pdf files; I try not to bother reading a text nobody bothered to write.
-
+The practice of deliberate writing and research is too important to give up.
 For original proof-based work, I try to stay away from LLMs too.
 The thought of outsourcing this to robots fills me with little but sadness,
-and I worry that the 'assistance' results in missing opportunities for thinking, learning and growing.
+and I worry that the assistance results in missing opportunities for thinking, learning and growing.
+
+I do use LLMs to parse others' LLM-generated pdf files, and to deal with large volumes of code.
 
 I expect that I can continue this way of working for as long as I want without 'falling behind'.
-I believe that this strategy of non-use is available not only to tenured researchers like myself but also to junior academics for generations to come.
+I believe that strategies of non-use are available not only to tenured researchers like myself but also to junior academics for generations to come.
 
 At the same time, I can see a future where mathematicians use open-source robots to take up research projects of previously-unimaginable scale and scope.
 That future will be good in its own way.

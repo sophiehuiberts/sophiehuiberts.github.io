@@ -17,7 +17,7 @@ rss_pubdate = date
 > 1. Interpretations of the Hirsch refutation (you are here)
 > 2. [The big-O model of time](/blog/2026/bigo)
 > 3. [The Exponential Time Hypothesis](/blog/2026/eth)
-> 4. NP-hardness and the empirical content of theory
+> 4. [The empirical content of theory](/blog/2026/nphard)
 > 5. Conclusion
 
 For this second installment of the series we talk about interpretations of theorems.
