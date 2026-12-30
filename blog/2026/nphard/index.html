@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" href="/libs/katex/katex.min.css">
+     
+  
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/css/franklin.css">
+  <!-- <link href="/css/style.css" rel="stylesheet" type="text/css"> -->
+  <link href="/css/col.css" rel="stylesheet" media="screen and (min-width: 630px)" type="text/css">
+   <title>The empirical content of theory</title>  
+  <link rel="alternate" type="application/rss+xml" title="Sophie Huiberts Feed" href="/feed.xml" />
+
+  <meta property="og:type"  content="article">
+  <meta property="og:site_name" content="Sophie Huiberts">
+
+  
+  <meta property="og:title" content="The empirical content of theory">
+  
+
+  
+  <meta property="og:description" content="What does progress look like?">
+  
+
+
+</head>
+<body>
+
+
+
+<nav class="franklin-content" style="margin-top: 1.5em;">
+    <a href="/"><b>(home)</b></a>
+             &ensp; // &ensp;
+    <a href="/publications"><b>(publications)</b></a>
+             &ensp; // &ensp;
+    <a href="/tag/blog"><b>(blog)</b></a>
+             &ensp; // &ensp;
+    <a href="/scans"><b>(scans from the library)</b></a>
+</nav>
+<header class="franklin-content" style="margin-top: 1.5em;">
+   <h1>The empirical content of theory</h1> 
+</header>
+<!-- Content appended here -->
+<div class="franklin-content">
+<blockquote>
+<p>This december I write a series on blog posts on theoretical computer science as a scientific pursuit. Planned table of contents:</p>
+<ol>
+<li><p><a href="/blog/2026/tcs-as-science">Introduction</a></p>
+</li>
+<li><p><a href="/blog/2026/interpretation">Interpretations of the Hirsch refutation</a></p>
+</li>
+<li><p><a href="/blog/2026/bigo">The big-O model of time</a></p>
+</li>
+<li><p><a href="/blog/2026/eth">The Exponential Time Hypothesis</a></p>
+</li>
+<li><p>The empirical content of theory &#40;you are here&#41;</p>
+</li>
+<li><p>Conclusion</p>
+</li>
+</ol>
+</blockquote>
+<p>Frequently, we prove theorems where we do not directly state their real-world implications but certainly the shape of our theorems do suggest something. For example, sometimes the best upper bounds we can prove depend on some input parameter. When the parameter is larger, the bound is weaker. When the parameter is smaller, the bound is stronger. This scenario occurs frequently, in areas like fixed-parameter tractability and smoothed analysis</p>
+<p>There is a tempting implicit inference to take from such bounds: if the parameter is very small or large then this tells us something about the quantity that is being bounded. <a href="https://sophie.huiberts.me/blog/2026/beyond-worst-case/">This need not be true.</a></p>
+<p>Let us consider a silly example to illustrate the problem. We ask ourselves: how much water does a human need to drink in a day?</p>
+<h3 id="first_bound"><a href="#first_bound" class="header-anchor">First bound</a></h3>
+<p>There are around <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><msup><mn>0</mn><mn>80</mn></msup></mrow><annotation encoding="application/x-tex">10^{80}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">80</span></span></span></span></span></span></span></span></span></span></span></span> protons in the universe. Each water molecule requires 10 protons, so there can be no more than <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><msup><mn>0</mn><mn>79</mn></msup></mrow><annotation encoding="application/x-tex">10^{79}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">79</span></span></span></span></span></span></span></span></span></span></span></span> molecules of <em>unique</em> water. The weight of that unique water would be around <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>1</mn><msup><mn>0</mn><mn>53</mn></msup></mrow><annotation encoding="application/x-tex">3 \cdot 10^{53}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">53</span></span></span></span></span></span></span></span></span></span></span></span> kilograms. Since humans continue to survive, they drink no more than <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>1</mn><msup><mn>0</mn><mn>53</mn></msup></mrow><annotation encoding="application/x-tex">2 \cdot 10^{53}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">53</span></span></span></span></span></span></span></span></span></span></span></span> kilograms of unique water per day.</p>
+<p>Given the measured assumptions, this upper bound is mathematically rigorous. But it is also worthless for multiple reasons, some more obvious than others:</p>
+<ol>
+<li><p>The answer is wrong by about 53 orders of magnitude.</p>
+</li>
+<li><p>The mechanism used in the proof is not the relevant mechanism in real life.</p>
+</li>
+<li><p>The bound suggests incorrect relations.</p>
+</li>
+</ol>
+<p>The first is obvious: we know that the real answer is around 2 liters, so our bound is a factor <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><msup><mn>0</mn><mn>53</mn></msup></mrow><annotation encoding="application/x-tex">10^{53}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">53</span></span></span></span></span></span></span></span></span></span></span></span> too high.</p>
+<p>The second is more interesting: the principles that govern real-world water drinking do not appear in our mathematical analysis, and the principles used in our analysis have no bearing on real-world water drinking. Although we asked for an upper bound and we proved an upper bound, does not mean that we learned anything. In this case that is obvious because we know the true answer, but this water drinking story is a metaphor for algorithms research and there we mostly do not know the true answer beforehand.</p>
+<p>The third point is a wrong <em>implied</em> relation. Our bound scales linearly with the amount of matter in the observable universe, which an inattentive reader may interpret as implying that &quot;if there was more matter in the observable universe, then humans would drink more.&quot; Again, a ridiculous inference but one which is only ridiculous because we already know it to be false.</p>
+<h3 id="second_bound"><a href="#second_bound" class="header-anchor">Second bound</a></h3>
+<p>The solar system contains around <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>1</mn><msup><mn>0</mn><mn>30</mn></msup></mrow><annotation encoding="application/x-tex">2 \cdot 10^{30}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">30</span></span></span></span></span></span></span></span></span></span></span></span> kg worth of mass. This includes all the matter within one light-day from earth. Therefore, a human drinks at most <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>1</mn><msup><mn>0</mn><mn>30</mn></msup></mrow><annotation encoding="application/x-tex">2 \cdot 10^{30}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">30</span></span></span></span></span></span></span></span></span></span></span></span> kg of unique water per day.</p>
+<p>This new bound is a lot stronger than the old one, and it was able to be so much stronger because we developed a new proof technique of sorts. This is big theoretical progress: we went from an &#40;inter-&#41;galactic bound to a solar-system-sized bound.</p>
+<p>However: all the same problems that applied to the first bound, also apply to the second bound. In real terms, the second bound taught us nothing new about actual humans drinking actual water. Just like the first one didn&#39;t.</p>
+<h3 id="changing_mechanisms"><a href="#changing_mechanisms" class="header-anchor">Changing mechanisms</a></h3>
+<p>Sometimes running time bounds progress linearly, but the mechanism used in the proof changes. An example is in smoothed analysis of the simplex method.</p>
+<ol>
+<li><p>In 2001, Spielman and Teng proved upper bounds by showing that nearby objective vectors are likely optimized by the same basic feasible solution.</p>
+</li>
+<li><p>In 2005, Deshpande and Spielman proved upper bounds by showing that a certain polygon has large exterior angles.</p>
+</li>
+<li><p>In 2009, Vershynin proved upper bounds by showing that a dual polygon has bounded perimeter and long edges.</p>
+</li>
+<li><p>In 2023, Lee, Zhang and myself proved upper bounds by showing that a dual polygon has large facet-vertex distance.</p>
+</li>
+<li><p>In 2025, Bach and myself proved upper bounds by showing that a different primal polygon has large facet-vertex distance.</p>
+</li>
+</ol>
+<p>The progress here is not through more accurate analysis of a single mechanism: each of these papers demonstrates a wholly new mechanism by which the simplex method&#39;s smoothed complexity is bounded.</p>
+<p>Mathematically speaking, all these papers build on each other: the later papers could not have happened without the earlier ones. But scientifically speaking, they each propose different structures that they claim are the relevant object to look at. So does that mean they disagree with eachother in a way? I don&#39;t know. But certainly, if you looked at one of these papers and tried to extract a sentence of the form &quot;the simplex method is fast because of X&quot; then you would give very different explanations.</p>
+<h3 id="conclusion"><a href="#conclusion" class="header-anchor">Conclusion</a></h3>
+<p>Today we saw two upper bounds for two different problems: human water drinking, and smoothed analysis of the simplex method. To me, these two examples show the same problems:</p>
+<ol>
+<li><p>you can prove upper bounds on quantities even by using the wrong causal mechanism, and</p>
+</li>
+<li><p>making quantitative progress towards the correct answer does not imply that you make qualititative progress towards the correct answer.</p>
+</li>
+</ol>
+<p>Question for you, the reader: does this matter? Does this interfere with our ability to assess what progress looks like?</p>
+<footer>
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> Sophie Huiberts.
+     <time datetime="2026-12-30">2026-12-30</time>.
+    <br>
+    Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a>
+</footer>
+</div><!-- CONTENT ENDS HERE -->
+    
+        
+
+
+
+    
+    
+  </body>
+</html>
