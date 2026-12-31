@@ -11,14 +11,14 @@ rss_description = "What is easy and what is hard?"
 rss_pubdate = date
 +++
 
-> This december I write a series on blog posts on theoretical computer science as a scientific pursuit.
-> Planned table of contents:
+> A series on blog posts on theoretical computer science as a scientific pursuit.
+> Table of contents:
 > 0. [Introduction](/blog/2026/tcs-as-science)
 > 1. [Interpretations of the Hirsch refutation](/blog/2026/interpretation)
 > 2. [The big-O model of time](/blog/2026/bigo)
 > 3. The Exponential Time Hypothesis (you are here)
 > 4. [The empirical content of theory](/blog/2026/nphard)
-> 5. Conclusion
+> 5. [Conclusion](/blog/2026/tcs-as-science-conclusion)
 
 This is a series about theoretical computer scientists' judgements and perspectives.
 And there has never been a better time to see those in action than the past months.

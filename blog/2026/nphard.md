@@ -11,14 +11,14 @@ rss_description = "What does progress look like?"
 rss_pubdate = date
 +++
 
-> This december I write a series on blog posts on theoretical computer science as a scientific pursuit.
-> Planned table of contents:
+> A series on blog posts on theoretical computer science as a scientific pursuit.
+> Table of contents:
 > 0. [Introduction](/blog/2026/tcs-as-science)
 > 1. [Interpretations of the Hirsch refutation](/blog/2026/interpretation)
 > 2. [The big-O model of time](/blog/2026/bigo)
 > 3. [The Exponential Time Hypothesis](/blog/2026/eth)
 > 4. The empirical content of theory (you are here)
-> 5. Conclusion
+> 5. [Conclusion](/blog/2026/tcs-as-science-conclusion)
 
 
 Frequently, we prove theorems where we do not directly state their real-world implications but certainly the shape of our theorems do suggest something.

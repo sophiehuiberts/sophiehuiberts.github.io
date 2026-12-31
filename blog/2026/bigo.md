@@ -11,14 +11,14 @@ rss_description = "Nothing valued is here. What is hidden here is dangerous and 
 rss_pubdate = date
 +++
 
-> This december I write a series on blog posts on theoretical computer science as a scientific pursuit.
-> Planned table of contents:
+> A series on blog posts on theoretical computer science as a scientific pursuit.
+> Table of contents:
 > 0. [Introduction](/blog/2026/tcs-as-science)
 > 1. [Interpretations of the Hirsch refutation](/blog/2026/interpretation)
 > 2. The big-O model of time (you are here)
 > 3. [The Exponential Time Hypothesis](/blog/2026/eth)
 > 4. [The empirical content of theory](/blog/2026/nphard)
-> 5. Conclusion
+> 5. [Conclusion](/blog/2026/tcs-as-science-conclusion)
 
 In theoretical computer science we often describe the running time of algorithms using *big-O notation*.
 This notation encourages us to forget about constant factors in the running time, leading to statements such as "heapsort, merge sort, and timsort each run in $O(n \log n)$ time."

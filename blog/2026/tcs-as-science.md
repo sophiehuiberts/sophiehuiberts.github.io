@@ -11,14 +11,14 @@ rss_description = "A blog series announcement."
 rss_pubdate = date
 +++
 
-> This december I write a series on blog posts on theoretical computer science as a scientific pursuit.
-> Planned table of contents:
+> A series on blog posts on theoretical computer science as a scientific pursuit.
+> Table of contents:
 > 0. Introduction (you are here)
 > 1. [Interpretations of the Hirsch refutation](/blog/2026/interpretation)
 > 2. [The big-O model of time](/blog/2026/bigo)
 > 3. [The Exponential Time Hypothesis](/blog/2026/eth)
 > 4. [The empirical content of theory](/blog/2026/nphard)
-> 5. Conclusion
+> 5. [Conclusion](/blog/2026/tcs-as-science-conclusion)
 
 People, both junior and senior, are worried about the future.
 Given the events of the past months, there is much talk about the nature of our field.
